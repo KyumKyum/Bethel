@@ -1,0 +1,46 @@
+@import 'tailwindcss';
+@plugin '@tailwindcss/typography';
+
+.glass-panel {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 16px;
+    padding: 20px;
+    color: white;
+}
+
+/* --- 1. Paste your font definitions here --- */
+@font-face {
+    font-family: 'PfStardust30';
+    src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/2506-1@1.0/PFStardust.woff2') format('woff2');
+    font-weight: 400;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'PfStardust30';
+    src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/2506-1@1.0/PFStardustBold.woff2') format('woff2');
+    font-weight: 700;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'PfStardust30';
+    src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/2506-1@1.0/PFStardustExtraBold.woff2') format('woff2');
+    font-weight: 800;
+    font-display: swap;
+}
+
+/* --- 2. Apply it to the body --- */
+:root {
+    /* Define it as a variable for easy use elsewhere */
+    --font-main: 'PfStardust30', sans-serif;
+}
+
+body {
+    font-family: var(--font-main);
+    margin: 0;
+    /* This ensures pixel-art fonts look crisp */
+    -webkit-font-smoothing: none; 
+}
